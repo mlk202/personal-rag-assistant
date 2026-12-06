@@ -2,7 +2,7 @@
 title Personal RAG Assistant
 cd /d "%USERPROFILE%\develop\personal-rag-assistant"
 call venv\Scripts\activate.bat
-echo Asistan baslatiliyor... Tarayici birazdan acilacak.
-echo Kapatmak icin bu pencereyi kapatabilirsin.
+echo Starting the assistant... the browser will open in a moment.
+echo Close this window to stop the assistant.
 python -m streamlit run app.py
 pause
